@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Jost:wght@300;400;500&display=swap');
+
+:root {
+  --dune: #F6F5EC;
+  --snow: #F3F2EC;
+  --pampas: #e6ddcc;
+  --sand: #C9BDAD;
+  --tan: #9f7d58;
+  --leather: #5d4334;
+  --charcoal: #363636;
+
+  --nav-height: 72px;
+  --nav-height-scrolled: 58px;
+  --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+  margin: 0;
+  font-family: 'Jost', sans-serif;
+  background-color: var(--snow);
+  color: var(--charcoal);
+  box-sizing: border-box;
+}

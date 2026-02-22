@@ -1,0 +1,249 @@
+/* ─────────────────────────────────────────
+   Footer — AsOne  |  Warm Editorial Style
+   ───────────────────────────────────────── */
+
+
+/* ── Base ── */
+.footer {
+  background: var(--charcoal);
+  color: var(--sand);
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  width: 100%;
+}
+
+/* ── Top decorative rule ── */
+.footer__rule {
+  height: 3px;
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    var(--tan) 30%,
+    var(--leather) 60%,
+    transparent 100%
+  );
+}
+
+/* ── Inner grid ── */
+.footer__inner {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1.2fr;
+  gap: 56px;
+  margin: 0;
+  padding: 64px 40px 48px;
+}
+
+/* ── Brand Column ── */
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.footer__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--tan);
+  text-decoration: none;
+}
+
+.footer__wordmark {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.7rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--dune);
+  line-height: 1;
+}
+
+.footer__tagline {
+  font-size: 0.83rem;
+  font-weight: 300;
+  line-height: 1.75;
+  color: var(--sand);
+  letter-spacing: 0.02em;
+  margin: 0;
+  max-width: 240px;
+}
+
+/* ── Social Icons ── */
+.footer__socials {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+  flex-wrap: wrap;
+}
+
+.footer__social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 3px;
+  border: 1px solid rgba(201, 189, 173, 0.2);
+  color: var(--sand);
+  text-decoration: none;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.2s ease;
+}
+
+.footer__social-link:hover {
+  background: var(--tan);
+  border-color: var(--tan);
+  color: var(--dune);
+  transform: translateY(-2px);
+}
+
+/* ── Generic Column ── */
+.footer__col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ── Headings ── */
+.footer__heading {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--dune);
+  margin: 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(201, 189, 173, 0.18);
+  text-transform: uppercase;
+}
+
+/* ── Quick Links ── */
+.footer__links {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.footer__link {
+  font-size: 0.8rem;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sand);
+  text-decoration: none;
+  padding: 5px 0;
+  border-bottom: 1px solid transparent;
+  transition: color 0.22s ease, border-color 0.22s ease, padding-left 0.22s ease;
+}
+
+.footer__link:hover {
+  color: var(--tan);
+  padding-left: 6px;
+}
+
+/* ── Contact ── */
+.footer__contact {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer__contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.83rem;
+  font-weight: 300;
+  color: var(--sand);
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color 0.22s ease;
+}
+
+.footer__contact-item svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--tan);
+}
+
+a.footer__contact-item:hover {
+  color: var(--tan);
+}
+
+/* ── Bottom Bar ── */
+.footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 40px;
+  border-top: 1px solid rgba(201, 189, 173, 0.12);
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer__copy {
+  font-size: 0.74rem;
+  font-weight: 300;
+  letter-spacing: 0.06em;
+  color: rgba(201, 189, 173, 0.55);
+  margin: 0;
+}
+
+.footer__bottom-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer__bottom-link {
+  font-size: 0.74rem;
+  font-weight: 300;
+  letter-spacing: 0.06em;
+  color: rgba(201, 189, 173, 0.55);
+  text-decoration: none;
+  transition: color 0.22s ease;
+}
+
+.footer__bottom-link:hover {
+  color: var(--tan);
+}
+
+.footer__dot {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: rgba(201, 189, 173, 0.3);
+}
+
+/* ── Responsive ── */
+@media (max-width: 860px) {
+  .footer__inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 48px 32px 40px;
+  }
+
+  .footer__brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 540px) {
+  .footer__inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 40px 24px 32px;
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 24px;
+    gap: 8px;
+  }
+}
