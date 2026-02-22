@@ -9,7 +9,7 @@ function FAQs() {
             <NavBar></NavBar>
             <div>
                 <h1>This is FAQ Page</h1>
-                <h1>By Tongo</h1>
+                <h1>By Alex</h1>
                 <p>Search about the modern layouts of FAQ pages</p>
                 <p>Consider pinterest for inspiration and youtube for tutorials</p>
                 <p>Cards, coloring, links, buttons etc</p>
